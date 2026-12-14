@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Power BI
+*.pbix.bak
+
+# Editor
+.vscode/
+.idea/
+
+# Credentials
+*.env
+mysql_credentials.txt
+
+.venv/
+__pycache__/
+.env
+.DS_Store
+.streamlit/secrets.toml
